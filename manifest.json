@@ -1,0 +1,9 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Auto-link Linear issues in your notes, with hover cards and a preview panel.",
+  "author": "just-be",
+  "isDesktopOnly": false
+}
