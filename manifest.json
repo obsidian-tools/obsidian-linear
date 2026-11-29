@@ -5,5 +5,6 @@
   "minAppVersion": "1.11.4",
   "description": "Auto-link Linear issues in your notes, with hover cards and a preview panel.",
   "author": "just-be",
+  "authorUrl": "https://github.com/just-be-dev",
   "isDesktopOnly": false
 }
